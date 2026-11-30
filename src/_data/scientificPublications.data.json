@@ -7145,5 +7145,61 @@
     "notes": "",
     "sourceId": "openalex:https://openalex.org/W7215186508",
     "source": "openalex"
+  },
+  {
+    "id": "dissertationthesis-2026-rf600",
+    "code": "dissertation-thesis",
+    "year": 2026,
+    "status": "Published",
+    "authorsText": "Kamrul Faisal",
+    "title": "Safeguarding vulnerable data subjects in the digital age",
+    "venue": "Dissertationes Universitatis Helsingiensis",
+    "doi": "",
+    "url": "https://researchportal.helsinki.fi/en/publications/06269b13-3cc1-460b-b037-ca18dafbd222",
+    "notes": "",
+    "sourceId": "orcid:226587162",
+    "source": "orcid"
+  },
+  {
+    "id": "journalarticle-2025-rf601",
+    "code": "journal-article",
+    "year": 2025,
+    "status": "Published",
+    "authorsText": "Kamrul Faisal",
+    "title": "Children’s Rights to Personal Data Protection",
+    "venue": "EU law live. Weekend edition",
+    "doi": "",
+    "url": "https://researchportal.helsinki.fi/en/publications/ceb9478e-2b13-4d72-bbe4-54bd1279d061",
+    "notes": "",
+    "sourceId": "orcid:181701759",
+    "source": "orcid"
+  },
+  {
+    "id": "journalarticle-2024-rf598",
+    "code": "journal-article",
+    "year": 2024,
+    "status": "Published",
+    "authorsText": "",
+    "title": "Vierashuoneessa professori Susanna Lindroos-Hovinheimo",
+    "venue": "Edilex",
+    "doi": "",
+    "url": "https://researchportal.helsinki.fi/en/publications/b7f75b0c-466e-4bf9-b541-a4d1486a46f6",
+    "notes": "",
+    "sourceId": "orcid:177270574",
+    "source": "orcid"
+  },
+  {
+    "id": "bookchapter-2023-rf599",
+    "code": "book-chapter",
+    "year": 2023,
+    "status": "Published",
+    "authorsText": "Susanna Lindroos-Hovinheimo",
+    "title": "Euroopan unionin tuomioistuimen punnintaa yksityisyydestä ja julkisuudesta",
+    "venue": "Vapaita sanoja",
+    "doi": "",
+    "url": "https://researchportal.helsinki.fi/en/publications/bd6f2792-c6c0-4375-9d92-a0fb09ce1cee",
+    "notes": "",
+    "sourceId": "orcid:145461464",
+    "source": "orcid"
   }
 ]
