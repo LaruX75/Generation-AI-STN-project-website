@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-01T23:21:08.731Z",
+  "fetchedAt": "2026-12-03T04:29:08.589Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-02T12:02:56Z",
+      "title": "Automaatio ja tekoäly muuttavat kaivostyötä – yhtiöt hakevat uudesta teknologiasta tehoa ja kasvua",
+      "url": "https://yle.fi/a/74-20259985",
+      "lead": "Outokummun Kemin kaivoksen johtaja Henri Simpanen sanoo, että kysymys on enemmän työn luonteen muuttumisesta kuin henkilöstövähennyksistä."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-02T11:00:58Z",
+      "title": "Anthropicin tekoäly löysi heikkouksia kvantti­turvallisesta salauksesta, mutta uhka ei ole välitön",
+      "url": "https://yle.fi/a/74-20260020",
+      "lead": "Kvantti­turvallisia salaus­järjestelmiä on kehitetty urakalla jo vuosikymmen. Nyt tekoälyn tekemät löydökset haastavat tämän työn, mutta eivät tee sitä tyhjäksi."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-02T07:37:27Z",
+      "title": "Minna Mustakallio: Tekoälyn hyödyt rakentuvat tiimien kautta, eivät supersankareiden",
+      "url": "https://yle.fi/a/20-10009875",
+      "lead": "Vastuullinen tekoäly ei ole vain malleja ja ohjeistuksia, vaan sitä miten toimimme yhdessä ja mitä valitsemme tavoitella, kirjoittaa Ylen vastuullisen tekoälyn päällikkö Minna Mustakallio."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-01T06:33:07Z",
@@ -22,13 +43,6 @@
       "title": "Britannian pääministeri: Ison kyber­hyökkäyksen takana on tekoäly",
       "url": "https://yle.fi/a/74-20259819",
       "lead": "Tekoäly on voinut jo nyt ohittaa ihmisen kyvyn hallita sitä, kertoi Britannian pääministeri Andy Burnham."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-29T09:03:57Z",
-      "title": "Yksi Jyväskylän yliopiston koulutusala palaa ensi vuonna pääsykokeissa takaisin kynään ja paperiin",
-      "url": "https://yle.fi/a/74-20259126",
-      "lead": "Joissakin korkeakouluissa on palattu perinteisiin työvälineisiin tekoälyyn liittyvän vilpin ehkäisemiseksi."
     },
     {
       "personName": "tekoäly",
@@ -127,20 +141,6 @@
       "title": "Tekoälyjätti Anthropic listautui vihdoin pörssiin – tämän takia koko maailma katsoo nyt sen kurssia",
       "url": "https://yle.fi/a/74-20257680",
       "lead": "Pörssikaupan aloittaminen Claude-tekoälystä tunnetun Anthropicin osakkeilla on testi sille, kestääkö sijoittajien usko tekoälyhuuman."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-18T11:54:45Z",
-      "title": "Ryvettynyt Nvidia toi tekoäly­sijoittajille helpotuksen huokauksen – seuraava kompastinkivi odottaa huomisiltana",
-      "url": "https://yle.fi/a/74-20257598",
-      "lead": "Pörssit nousuun singonnut tekoälysektori on taitekohdassa. Hermostunut markkina sai hetkellisen helpotuksen, mutta seuraava jännityksen hetki odottaa huomenna."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-16T07:22:26Z",
-      "title": "YK:n ilmastopäällikkö korostaa tekoälyn mahdollisuuksia ja vaaroja",
-      "url": "https://yle.fi/a/74-20257139",
-      "lead": ""
     },
     {
       "personName": "Teemu Roos",
