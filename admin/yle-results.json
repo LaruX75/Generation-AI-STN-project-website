@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-03T04:29:08.589Z",
+  "fetchedAt": "2026-12-04T05:40:28.977Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-03T12:10:35Z",
+      "title": "PELAAMINEN KALLISTUU?!",
+      "url": "https://yle.fi/v/video/91-20260434",
+      "lead": "Pelikoneet ovat kallistuneet vuoden aikana paljon, ja syynä on tekoäly."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-02T12:02:56Z",
@@ -85,13 +92,6 @@
       "title": "Suomi on tekoälyn laskenta­tehon kärki­maita, mutta julkisten palvelujen uudistamiseen riittää vain murusia",
       "url": "https://yle.fi/a/74-20259004",
       "lead": "Pääministerin tilaamassa selvityksessä ehdotetaan, että kansalainen voisi jatkossa valtuuttaa oman tekoäly­agenttinsa asioimaan viranomaisissa."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-24T16:33:44Z",
-      "title": "Oletko kuullut mikro­draamoista? Ala mullistui Kiinassa vain parissa kuukaudessa",
-      "url": "https://yle.fi/a/74-20246765",
-      "lead": "Tekoäly on mullistanut suosittujen mikrodraamojen tuotantoja rajummin kuin mitään muuta alaa Kiinassa."
     },
     {
       "personName": "tekoäly",
