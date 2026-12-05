@@ -1,20 +1,48 @@
 {
-  "fetchedAt": "2026-12-04T05:40:28.977Z",
+  "fetchedAt": "2026-12-05T13:56:41.711Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-04T22:30:37Z",
+      "title": "NY Times: Tekoälytyökaluja käyttäneet Kiinan hakkerit murtauivat USA:n virastojen järjestelmiin",
+      "url": "https://yle.fi/a/74-20260749",
+      "lead": "Talouslehti Financial Timesin mukaan Anthropicin sekä OpenAI:n tekoälymallit ovat haavoittuvaisia Kiinan ja muiden valtiollisten toimijoiden kyberhyökkäyksille."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-04T18:27:57Z",
+      "title": "Virtuaalivaluutta Bitcoinin arvo laski alimmalle tasolleen yli kahteen vuoteen",
+      "url": "https://yle.fi/a/74-20260738",
+      "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-04T15:04:07Z",
+      "title": "Tutkijat: Tekoäly uhkailee herkästi ydinaseilla",
+      "url": "https://yle.fi/a/74-20260615",
+      "lead": "Tekoälyn käyttö eskaloituvassa kriisissä tuo tutkijoiden mukaan uuden riskin: kielimallit suosittelevat hanakasti, että vastustajaa uhataan ydinaseen käytöllä."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-04T14:31:17Z",
+      "title": "Suomalaisten pankkitilit eivät ole turvassa, jos nyt ei pidetä kiirettä – kvantti­salauksen pitää olla pian arkea",
+      "url": "https://yle.fi/a/74-20260663",
+      "lead": "Tekoälyn vauhdittama murros uhkaa nykyisiä tietoturva­ratkaisuja. Sijoittajat reagoivat. Bitcoin romahti ja tietoturva­yhtiöt nousivat pörssissä."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-04T10:11:26Z",
+      "title": "Traficom: Tekoälyagenttien avulla tehty tietomurtoja myös Suomessa",
+      "url": "https://yle.fi/a/74-20260626",
+      "lead": "Tietomurtojen kohteena on ollut yrityksiä ja organisaatioita. Vielä ei ole varmuutta siitä, olivatko tuoreet hotellijärjestelmien murrot agenttien tekemiä."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-03T12:10:35Z",
       "title": "PELAAMINEN KALLISTUU?!",
       "url": "https://yle.fi/v/video/91-20260434",
       "lead": "Pelikoneet ovat kallistuneet vuoden aikana paljon, ja syynä on tekoäly."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-02T12:02:56Z",
-      "title": "Automaatio ja tekoäly muuttavat kaivostyötä – yhtiöt hakevat uudesta teknologiasta tehoa ja kasvua",
-      "url": "https://yle.fi/a/74-20259985",
-      "lead": "Outokummun Kemin kaivoksen johtaja Henri Simpanen sanoo, että kysymys on enemmän työn luonteen muuttumisesta kuin henkilöstövähennyksistä."
     },
     {
       "personName": "tekoäly",
@@ -95,38 +123,10 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-11-22T15:07:35Z",
-      "title": "Lahti-peli on Mikko Meriläiselle ensimmäinen – tekoälyn avulla ilman koodauskokemustakin voi kehittää itse kokonaisen pelin",
-      "url": "https://yle.fi/a/74-20257855",
-      "lead": "Tekoälyn ansiosta oman tietokonepelin kehittäminen on tänä päivänä mahdollista myös ilman pelialan kokemusta. Aikaa se kuitenkin vaatii."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-22T10:52:09Z",
-      "title": "Liki 170 vuotta vanha pulma ratkesi tekoälyn avulla – matemaatikko: Tulkittava vielä ihmisille ymmärrettävästi",
-      "url": "https://yle.fi/a/74-20258338",
-      "lead": "Riemannin hypoteesia on jo kauan sovellettu käytännössä, mutta sen todistaminen on ollut matematiikan suurimpia ongelmia."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-11-22T04:45:35Z",
       "title": "Pekka Juntin kolumni: Tekoälyä rouskuttavat datakeskukset tarvitsevat älyttömän määrän tuulivoimaloita Suomen metsiin",
       "url": "https://yle.fi/a/74-20257949",
       "lead": "Kuinka paljon tekoälyä ja sitä pyörittäviä datakeskuksia tarvitsemme – pärjäisimmekö mitenkään vähemmällä, Juntti kysyy."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-20T07:11:21Z",
-      "title": "Anthropicin listautuminen teki lähes kaikista tekoälyjätin työntekijöistä miljonäärejä",
-      "url": "https://yle.fi/a/74-20258044",
-      "lead": "Yhtiön listautumisanti oli suurin koskaan."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-19T17:05:24Z",
-      "title": "Saitko potkut tekoälyn vuoksi? Kerro Ylelle, teemme juttua",
-      "url": "https://yle.fi/a/74-20258000",
-      "lead": "Useat työnantajat ovat perustelleet muutos­neuvotteluja tänä vuonna tekoälyn nopean kehityksen aiheuttamilla muutoksilla."
     },
     {
       "personName": "tekoäly",
