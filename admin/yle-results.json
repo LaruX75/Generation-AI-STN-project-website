@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-06T14:05:46.548Z",
+  "fetchedAt": "2026-12-07T16:32:20.996Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-07T15:16:09Z",
+      "title": "Terveysjätti horjui kyber­hyökkäyksessä Yhdys­valloissa – Sama voi tapahtua myös Suomessa, sanoo professori",
+      "url": "https://yle.fi/a/74-20258735",
+      "lead": "Yhdysvaltalainen terveydenhuolto­jätti ajautui vakavaan kriisiin kyber­hyökkäyksen jälkeen."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-07T08:21:33Z",
+      "title": "Kysely: Lähes puolet tietojenkäsittely­tieteen opiskelijoista pelkää tekoälyn aiheuttavan massa­työttömyyttä",
+      "url": "https://yle.fi/a/74-20260956",
+      "lead": "Tietojenkäsittely­tieteen opiskelijat suhtautuvat työllisyys­näkymiinsä synkemmin kuin tekniikan alan opiskelijat keskimäärin."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-07T05:49:55Z",
+      "title": "Tekoäly ennustaa terveysriskejä yhdellä lukemalla – uusi mittari tunnistaa haurauden varhain",
+      "url": "https://yle.fi/a/74-20260940",
+      "lead": "Oulun yliopistossa kehitetty mittari ennustaa terveyden heikkenemistä kaiken ikäisillä, ei vain jo haurailla iäkkäillä potilailla."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-05T19:15:38Z",
@@ -15,13 +36,6 @@
       "title": "Britannian tiedustelupäällikkö varoittaa tekoälyn ”katastrofaalisista riskeistä”",
       "url": "https://yle.fi/a/74-20260802",
       "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-05T15:47:05Z",
-      "title": "Komissaari Henna Virkkunen haluaa Suomeenkin lisää datakeskuksia",
-      "url": "https://yle.fi/a/74-20260720",
-      "lead": "Datakeskusten määrä pitää kolmin­kertaistaa Euroopassa seuraavan viiden vuoden aikana, arvioi komissio. Henna Virkkusen mukaan Suomi on niille hyvä paikka."
     },
     {
       "personName": "tekoäly",
@@ -81,13 +95,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-01T02:57:24Z",
-      "title": "Kanada havaitsi verkoissaan tekoälyavusteista hakkerointia – saattaa sulkea sivustoja",
-      "url": "https://yle.fi/a/74-20259842",
-      "lead": "Tekoälypohjainen hakkerointi on kiihtynyt viime viikkoina  ympäri maailmaa."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-11-30T16:43:39Z",
       "title": "Britannian pääministeri: Ison kyber­hyökkäyksen takana on tekoäly",
       "url": "https://yle.fi/a/74-20259819",
@@ -134,13 +141,6 @@
       "title": "Suomi on tekoälyn laskenta­tehon kärki­maita, mutta julkisten palvelujen uudistamiseen riittää vain murusia",
       "url": "https://yle.fi/a/74-20259004",
       "lead": "Pääministerin tilaamassa selvityksessä ehdotetaan, että kansalainen voisi jatkossa valtuuttaa oman tekoäly­agenttinsa asioimaan viranomaisissa."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-19T09:34:33Z",
-      "title": "Tekoälyjätti Anthropic listautui vihdoin pörssiin – tämän takia koko maailma katsoo nyt sen kurssia",
-      "url": "https://yle.fi/a/74-20257680",
-      "lead": "Pörssikaupan aloittaminen Claude-tekoälystä tunnetun Anthropicin osakkeilla on testi sille, kestääkö sijoittajien usko tekoälyhuuman."
     },
     {
       "personName": "Teemu Roos",
