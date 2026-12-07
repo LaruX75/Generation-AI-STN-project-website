@@ -7201,5 +7201,33 @@
     "notes": "",
     "sourceId": "orcid:145461464",
     "source": "orcid"
+  },
+  {
+    "id": "pub-2027-602",
+    "code": "",
+    "year": 2027,
+    "status": "Published",
+    "authorsText": "Md Sajib Pramanic; Ilkka Jormanainen; Paavo Vartiainen; Matti J. Kortelainen",
+    "title": "RoboEdu: a Remote Robotics Education Environment for Learning ROS 2",
+    "venue": "Lecture notes in networks and systems",
+    "doi": "10.1007/978-3-032-33868-6_41",
+    "url": "",
+    "notes": "",
+    "sourceId": "openalex:https://openalex.org/W7241962377",
+    "source": "openalex"
+  },
+  {
+    "id": "pub-2027-603",
+    "code": "",
+    "year": 2027,
+    "status": "Published",
+    "authorsText": "Haris Mashood; Ilkka Jormanainen",
+    "title": "From Novice to Practitioner in Two Weeks: A Qualitative Study of Intensive Industrial Robotics Education",
+    "venue": "Lecture notes in networks and systems",
+    "doi": "10.1007/978-3-032-33868-6_36",
+    "url": "",
+    "notes": "",
+    "sourceId": "openalex:https://openalex.org/W7241998379",
+    "source": "openalex"
   }
 ]
