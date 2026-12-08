@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-07T16:32:20.996Z",
+  "fetchedAt": "2026-12-08T16:06:17.986Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-07T22:27:51Z",
+      "title": "Tekoälyosakkeet painoivat New Yorkin pörssejä",
+      "url": "https://yle.fi/a/74-20261136",
+      "lead": "Autonvalmistaja Teslan osake oli yli kymmenen prosentin laskussa sen jälkeen, kun Teslan ja avaruusyhtiö Spacex:n yhdistyminen kariutui."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-07T15:16:09Z",
@@ -57,13 +64,6 @@
       "title": "Tutkijat: Tekoäly uhkailee herkästi ydinaseilla",
       "url": "https://yle.fi/a/74-20260615",
       "lead": "Tekoälyn käyttö eskaloituvassa kriisissä tuo tutkijoiden mukaan uuden riskin: kielimallit suosittelevat hanakasti, että vastustajaa uhataan ydinaseen käytöllä."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-04T14:31:17Z",
-      "title": "Suomalaisten pankkitilit eivät ole turvassa, jos nyt ei pidetä kiirettä – kvantti­salauksen pitää olla pian arkea",
-      "url": "https://yle.fi/a/74-20260663",
-      "lead": "Tekoälyn vauhdittama murros uhkaa nykyisiä tietoturva­ratkaisuja. Sijoittajat reagoivat. Bitcoin romahti ja tietoturva­yhtiöt nousivat pörssissä."
     },
     {
       "personName": "tekoäly",
