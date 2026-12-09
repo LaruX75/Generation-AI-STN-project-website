@@ -1,20 +1,27 @@
 {
-  "fetchedAt": "2026-12-08T16:06:17.986Z",
+  "fetchedAt": "2026-12-09T18:36:27.608Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-09T18:13:46Z",
+      "title": "Muse-agentti tekee ostoksia ja varaa matkoja, mutta sen tietojen käyttö herättää tietoturva­huolia",
+      "url": "https://yle.fi/a/74-20261428",
+      "lead": "Muse-nimisen tekoälyagentin turvallisuudesta ollaan maailmalla huolissaan."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-09T05:39:26Z",
+      "title": "Tekoälytauhka on vuoden turhake",
+      "url": "https://yle.fi/a/74-20261388",
+      "lead": ""
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-07T22:27:51Z",
       "title": "Tekoälyosakkeet painoivat New Yorkin pörssejä",
       "url": "https://yle.fi/a/74-20261136",
       "lead": "Autonvalmistaja Teslan osake oli yli kymmenen prosentin laskussa sen jälkeen, kun Teslan ja avaruusyhtiö Spacex:n yhdistyminen kariutui."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-07T15:16:09Z",
-      "title": "Terveysjätti horjui kyber­hyökkäyksessä Yhdys­valloissa – Sama voi tapahtua myös Suomessa, sanoo professori",
-      "url": "https://yle.fi/a/74-20258735",
-      "lead": "Yhdysvaltalainen terveydenhuolto­jätti ajautui vakavaan kriisiin kyber­hyökkäyksen jälkeen."
     },
     {
       "personName": "tekoäly",
@@ -64,13 +71,6 @@
       "title": "Tutkijat: Tekoäly uhkailee herkästi ydinaseilla",
       "url": "https://yle.fi/a/74-20260615",
       "lead": "Tekoälyn käyttö eskaloituvassa kriisissä tuo tutkijoiden mukaan uuden riskin: kielimallit suosittelevat hanakasti, että vastustajaa uhataan ydinaseen käytöllä."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-04T10:11:26Z",
-      "title": "Traficom: Tekoälyagenttien avulla tehty tietomurtoja myös Suomessa",
-      "url": "https://yle.fi/a/74-20260626",
-      "lead": "Tietomurtojen kohteena on ollut yrityksiä ja organisaatioita. Vielä ei ole varmuutta siitä, olivatko tuoreet hotellijärjestelmien murrot agenttien tekemiä."
     },
     {
       "personName": "tekoäly",
