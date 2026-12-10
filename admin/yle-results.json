@@ -1,11 +1,25 @@
 {
-  "fetchedAt": "2026-12-09T18:36:27.608Z",
+  "fetchedAt": "2026-12-10T20:27:42.572Z",
   "count": 26,
   "articles": [
     {
       "personName": "tekoäly",
+      "datePublished": "2026-12-10T13:40:08Z",
+      "title": "Dario Amodei on Time-lehden vuoden henkilö",
+      "url": "https://yle.fi/a/74-20261769",
+      "lead": "Anthropicin perustaja ja toimitusjohtaja nousi laajemman yleisön tietoisuuteen syyskuussa, kun hän vaati tekoälyn kehityksen hidastamista maailman­laajuisesti."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-10T09:39:23Z",
+      "title": "Muse-agentti ilmestyi suomalaisten puhelimiin",
+      "url": "https://yle.fi/v/video/91-20261666",
+      "lead": "Metan teko­äly­agentti Muse julkaistiin Suomessa joulukuun alussa. Sen turvallisuudesta ollaan maailmalla huolissaan. Video: Kaisa Pukkila, Alina Räisänen"
+    },
+    {
+      "personName": "tekoäly",
       "datePublished": "2026-12-09T18:13:46Z",
-      "title": "Muse-agentti tekee ostoksia ja varaa matkoja, mutta sen tietojen käyttö herättää tietoturva­huolia",
+      "title": "Metan tekoälyagentti toimii nyt Suomessa – tietoturva huolettaa jopa yhtiön työntekijöitä",
       "url": "https://yle.fi/a/74-20261428",
       "lead": "Muse-nimisen tekoälyagentin turvallisuudesta ollaan maailmalla huolissaan."
     },
@@ -57,13 +71,6 @@
       "title": "Suomalainen Eino Korkala suunnitteli fontin, jota tekoäly ei pysty lukemaan",
       "url": "https://yle.fi/a/74-20260335",
       "lead": "Fontti kehitettiin vastauksena huoleen, että tekstejä käytetään luvatta tekoälyn kouluttamiseen."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-04T22:30:37Z",
-      "title": "NY Times: Tekoälytyökaluja käyttäneet Kiinan hakkerit murtauivat USA:n virastojen järjestelmiin",
-      "url": "https://yle.fi/a/74-20260749",
-      "lead": "Talouslehti Financial Timesin mukaan Anthropicin sekä OpenAI:n tekoälymallit ovat haavoittuvaisia Kiinan ja muiden valtiollisten toimijoiden kyberhyökkäyksille."
     },
     {
       "personName": "tekoäly",
@@ -127,13 +134,6 @@
       "title": "Selvitys: Yli puolet suomalaisista käyttää jo tekoälyä",
       "url": "https://yle.fi/a/74-20259316",
       "lead": "Jopa 85 prosenttia 16–24-vuotiaista oli käyttänyt generatiivista tekoälyä viimeisen kolmen kuukauden aikana."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-27T05:40:03Z",
-      "title": "SAP suunnittelee 10 000 työpaikan vähentämistä tekoälyn vuoksi",
-      "url": "https://yle.fi/a/74-20259285",
-      "lead": "Mediatietojen mukaan kustannussäästö­toimenpiteet keskittyvät erityisesti tuotekehitys-, suunnittelu- ja myynti­osastoihin."
     },
     {
       "personName": "tekoäly",
