@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-10T20:27:42.572Z",
+  "fetchedAt": "2026-12-11T21:37:10.381Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-11T13:59:14Z",
+      "title": "Tekoälyavustaja hiipi Whatsappiin ja muihin suosikki­sovelluksiin – luimme käyttöehdot, tämä on hyvä tietää",
+      "url": "https://yle.fi/a/74-20261940",
+      "lead": "Teknologiajätti Meta nappaa uuden tekoäly­avustajan avulla Facebookin kaltaisten suosikkiappien datan yhä laajemmin käyttöönsä, jos kuluttaja ei erikseen sitä kiellä."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-11T10:32:14Z",
+      "title": "Tekoälylelu voi alkaa puhua lapselle kuolemasta – Suomessa kauppaketjut eivät niitä myy",
+      "url": "https://yle.fi/a/74-20260267",
+      "lead": "Tekoälylelut jakoivat mielipiteitä vantaalaisessa lelukaupassa. Maailmalla niitä on vedetty myynnistä sopimattomien puheiden vuoksi."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-10T13:40:08Z",
@@ -36,13 +50,6 @@
       "title": "Tekoälyosakkeet painoivat New Yorkin pörssejä",
       "url": "https://yle.fi/a/74-20261136",
       "lead": "Autonvalmistaja Teslan osake oli yli kymmenen prosentin laskussa sen jälkeen, kun Teslan ja avaruusyhtiö Spacex:n yhdistyminen kariutui."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-07T08:21:33Z",
-      "title": "Kysely: Lähes puolet tietojenkäsittely­tieteen opiskelijoista pelkää tekoälyn aiheuttavan massa­työttömyyttä",
-      "url": "https://yle.fi/a/74-20260956",
-      "lead": "Tietojenkäsittely­tieteen opiskelijat suhtautuvat työllisyys­näkymiinsä synkemmin kuin tekniikan alan opiskelijat keskimäärin."
     },
     {
       "personName": "tekoäly",
@@ -134,13 +141,6 @@
       "title": "Selvitys: Yli puolet suomalaisista käyttää jo tekoälyä",
       "url": "https://yle.fi/a/74-20259316",
       "lead": "Jopa 85 prosenttia 16–24-vuotiaista oli käyttänyt generatiivista tekoälyä viimeisen kolmen kuukauden aikana."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-26T08:30:25Z",
-      "title": "Suomi on tekoälyn laskenta­tehon kärki­maita, mutta julkisten palvelujen uudistamiseen riittää vain murusia",
-      "url": "https://yle.fi/a/74-20259004",
-      "lead": "Pääministerin tilaamassa selvityksessä ehdotetaan, että kansalainen voisi jatkossa valtuuttaa oman tekoäly­agenttinsa asioimaan viranomaisissa."
     },
     {
       "personName": "Teemu Roos",
