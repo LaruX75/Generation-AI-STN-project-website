@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-12T20:18:14.159Z",
+  "fetchedAt": "2026-12-13T19:39:09.594Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-13T09:11:29Z",
+      "title": "It-alan opiskelijat pelkäävät tekoälyä tosissaan – ”Huoli pois”, sanoo järjestöpomo",
+      "url": "https://yle.fi/a/74-20261691",
+      "lead": "Luvut viittaavat siihen, että kohta ohjelmistoalalla mennään taas lujaa, uskoo Software Finlandin toimitusjohtaja Rasmus Roiha."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-13T07:00:37Z",
+      "title": "AI-pornon ansa",
+      "url": "https://yle.fi/v/video/91-20261639",
+      "lead": "Tekoäly vei Michael Fjellstörmin pornoriippuvuuden uudelle tasolle. Nyt hän haluaa varoittaa sen vaaroista. Katso Michaelin tarina Akuutista."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-11T13:59:14Z",
@@ -25,13 +39,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-10T09:39:23Z",
-      "title": "Muse-agentti ilmestyi suomalaisten puhelimiin",
-      "url": "https://yle.fi/v/video/91-20261666",
-      "lead": "Metan teko­äly­agentti Muse julkaistiin Suomessa joulukuun alussa. Sen turvallisuudesta ollaan maailmalla huolissaan. Video: Kaisa Pukkila, Alina Räisänen"
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-09T18:13:46Z",
       "title": "Metan tekoälyagentti toimii nyt Suomessa – tietoturva huolettaa jopa yhtiön työntekijöitä",
       "url": "https://yle.fi/a/74-20261428",
@@ -50,13 +57,6 @@
       "title": "Tekoälyosakkeet painoivat New Yorkin pörssejä",
       "url": "https://yle.fi/a/74-20261136",
       "lead": "Autonvalmistaja Teslan osake oli yli kymmenen prosentin laskussa sen jälkeen, kun Teslan ja avaruusyhtiö Spacex:n yhdistyminen kariutui."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-07T05:49:55Z",
-      "title": "Tekoäly ennustaa terveysriskejä yhdellä lukemalla – uusi mittari tunnistaa haurauden varhain",
-      "url": "https://yle.fi/a/74-20260940",
-      "lead": "Oulun yliopistossa kehitetty mittari ennustaa terveyden heikkenemistä kaiken ikäisillä, ei vain jo haurailla iäkkäillä potilailla."
     },
     {
       "personName": "tekoäly",
