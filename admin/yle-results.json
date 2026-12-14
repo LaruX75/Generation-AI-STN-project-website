@@ -1,7 +1,49 @@
 {
-  "fetchedAt": "2026-12-13T19:39:09.594Z",
+  "fetchedAt": "2026-12-14T21:52:37.637Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T14:20:06Z",
+      "title": "USU: Poliiseista tehty ennätysmäärä kanteluita – taustalla voi olla tekoäly",
+      "url": "https://yle.fi/a/74-20262346",
+      "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T09:23:23Z",
+      "title": "Analyysi: Vuoden 2000 tietokone­paniikki opettaa, miten tekoälyn salausuhkaan pitäisi suhtautua",
+      "url": "https://yle.fi/a/74-20261916",
+      "lead": "Kun Yhdysvaltain salaisin virasto ja tekoälyjätit varoittavat salauksen murtumisesta, kannattaa katsoa pintaa syvemmälle, kirjoittaa teknologia­toimittaja Teemu Hallamaa."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T08:28:40Z",
+      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt",
+      "url": "https://yle.fi/a/74-20253798",
+      "lead": "Humppilan talous oli niin suurissa vaikeuksissa, että kunnassa ryhdyttiin järeisiin toimiin."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T08:20:00Z",
+      "title": "Tullin kuvapankkeihin tehtiin tietomurto tekoälyn avulla",
+      "url": "https://yle.fi/a/74-20262221",
+      "lead": "Tietomurron tekijä pääsi tunkeutumaan Tullin kahteen kuvapankkiin.  Tullin mukaan asiakkaiden tietoja ei ole varastettu."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T03:30:39Z",
+      "title": "Löytääkö tekoälyapuri hajuveden tai Playstationin halvalla? Testasimme agentit jouluostoksilla",
+      "url": "https://yle.fi/a/74-20261227",
+      "lead": "AI-agentit eli tekoälyapurit rantautuvat Suomeen. Strategi odottaa, että ne mullistavat markkinoita ja säästävät kuluttajien aika ja rahaa."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-14T03:30:35Z",
+      "title": "Tekoälyagentit voivat laittaa ostamisen uusiksi",
+      "url": "https://yle.fi/v/video/91-20258158",
+      "lead": "Kokeilimme uusia tekoäly­apureita, jotka rantautuvat juuri Suomeen. Video: Sini Vuorikivi."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-13T09:11:29Z",
@@ -32,13 +74,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-10T13:40:08Z",
-      "title": "Dario Amodei on Time-lehden vuoden henkilö",
-      "url": "https://yle.fi/a/74-20261769",
-      "lead": "Anthropicin perustaja ja toimitusjohtaja nousi laajemman yleisön tietoisuuteen syyskuussa, kun hän vaati tekoälyn kehityksen hidastamista maailman­laajuisesti."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-09T18:13:46Z",
       "title": "Metan tekoälyagentti toimii nyt Suomessa – tietoturva huolettaa jopa yhtiön työntekijöitä",
       "url": "https://yle.fi/a/74-20261428",
@@ -50,13 +85,6 @@
       "title": "Tekoälytauhka on vuoden turhake",
       "url": "https://yle.fi/a/74-20261388",
       "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-07T22:27:51Z",
-      "title": "Tekoälyosakkeet painoivat New Yorkin pörssejä",
-      "url": "https://yle.fi/a/74-20261136",
-      "lead": "Autonvalmistaja Teslan osake oli yli kymmenen prosentin laskussa sen jälkeen, kun Teslan ja avaruusyhtiö Spacex:n yhdistyminen kariutui."
     },
     {
       "personName": "tekoäly",
@@ -95,13 +123,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-02T07:37:27Z",
-      "title": "Minna Mustakallio: Tekoälyn hyödyt rakentuvat tiimien kautta, eivät supersankareiden",
-      "url": "https://yle.fi/a/20-10009875",
-      "lead": "Vastuullinen tekoäly ei ole vain malleja ja ohjeistuksia, vaan sitä miten toimimme yhdessä ja mitä valitsemme tavoitella, kirjoittaa Ylen vastuullisen tekoälyn päällikkö Minna Mustakallio."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-01T06:33:07Z",
       "title": "Tekoäly-yhtiö löysi teoreettisen haavoittuvuuden internetiä suojaavassa salauksessa",
       "url": "https://yle.fi/a/74-20259864",
@@ -120,27 +141,6 @@
       "title": "Tekoälyn käyttäminen suomeksi kuluttaa enemmän laskentaa – tehokäyttäjät siirtyneet kommunikoimaan luolamiesten tyylillä",
       "url": "https://yle.fi/a/74-20259080",
       "lead": "Ruotsalaisen tekoäly-yrityksen selvityksen mukaan suomeksi kirjoitettu teksti kuluttaa tokeneita jopa kaksi kertaa enemmän kuin englannin kielellä."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-28T03:30:35Z",
-      "title": "Susanna pelkää irtisanomista: ”Tehtäväni on opettaa tekoälyä tekemään työni, jotta minulle voidaan antaa potkut”",
-      "url": "https://yle.fi/a/74-20253386",
-      "lead": "Asian­tuntijoiden mukaan tekoäly on lisännyt uudelleen­kouluttautumisen tarvetta."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-27T17:05:25Z",
-      "title": "Sosten pääsihteeri: Tekoäly tuo hoidon tarpeen arviointiin paljon hyvää",
-      "url": "https://yle.fi/a/74-20259422",
-      "lead": "Pääsihteerin mukaan tekoälyyn pitää kuitenkin suhtautua varauskella."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-11-27T08:03:25Z",
-      "title": "Selvitys: Yli puolet suomalaisista käyttää jo tekoälyä",
-      "url": "https://yle.fi/a/74-20259316",
-      "lead": "Jopa 85 prosenttia 16–24-vuotiaista oli käyttänyt generatiivista tekoälyä viimeisen kolmen kuukauden aikana."
     },
     {
       "personName": "Teemu Roos",
