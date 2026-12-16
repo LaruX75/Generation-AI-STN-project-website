@@ -1,7 +1,35 @@
 {
-  "fetchedAt": "2026-12-16T00:51:42.526Z",
+  "fetchedAt": "2026-12-16T15:44:12.966Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T13:41:29Z",
+      "title": "USA:ssa neljä osavaltiota haastoi tekoäly-yhtiöt oikeuteen vaatien lisää turvatoimia",
+      "url": "https://yle.fi/a/74-20262762",
+      "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T12:12:01Z",
+      "title": "Taiwan ja Japani yhteistyöhön tekoälyn ja mikrosirujen saralla",
+      "url": "https://yle.fi/a/74-20262729",
+      "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T09:51:11Z",
+      "title": "Presidentti Stubb varoitti katastrofista – tekoälyn suurmaat Kiina ja Yhdysvallat eivät tue Suomen vetoomusta",
+      "url": "https://yle.fi/a/74-20262667",
+      "lead": "Yli 30 maata on mukana Suomen ja Norjan tekoäly­vetoomuksessa YK:ssa. Maat vaativat lisää testausta ja valvontaa."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T07:05:33Z",
+      "title": "Asiantuntija jakaa Stubbin huolen mahdollisesta tekoälykatastrofista: Paneutukaa kotivaraan",
+      "url": "https://yle.fi/a/74-20262609",
+      "lead": "Tietoturvarikoksia tehdään nykyään tekoälyn avulla. Asiantuntijan mukaan tekoäly voi aiheuttaa myös suuria ongelmia sähkö- ja tietoverkkoihin."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-15T18:22:29Z",
@@ -60,13 +88,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-14T08:20:00Z",
-      "title": "Tullin kuvapankkeihin tehtiin tietomurto tekoälyn avulla",
-      "url": "https://yle.fi/a/74-20262221",
-      "lead": "Tietomurron tekijä pääsi tunkeutumaan Tullin kahteen kuvapankkiin.  Tullin mukaan asiakkaiden tietoja ei ole varastettu."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-14T03:30:39Z",
       "title": "Löytääkö tekoälyapuri hajuveden tai Playstationin halvalla? Testasimme agentit jouluostoksilla",
       "url": "https://yle.fi/a/74-20261227",
@@ -78,13 +99,6 @@
       "title": "Tekoälyagentit voivat laittaa ostamisen uusiksi",
       "url": "https://yle.fi/v/video/91-20258158",
       "lead": "Kokeilimme uusia tekoäly­apureita, jotka rantautuvat juuri Suomeen. Video: Sini Vuorikivi."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-11T13:59:14Z",
-      "title": "Tekoälyavustaja hiipi Whatsappiin ja muihin suosikki­sovelluksiin – luimme käyttöehdot, tämä on hyvä tietää",
-      "url": "https://yle.fi/a/74-20261940",
-      "lead": "Teknologiajätti Meta nappaa uuden tekoäly­avustajan avulla Facebookin kaltaisten suosikkiappien datan yhä laajemmin käyttöönsä, jos kuluttaja ei erikseen sitä kiellä."
     },
     {
       "personName": "tekoäly",
@@ -116,24 +130,10 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-05T17:13:34Z",
-      "title": "Britannian tiedustelupäällikkö varoittaa tekoälyn ”katastrofaalisista riskeistä”",
-      "url": "https://yle.fi/a/74-20260802",
-      "lead": ""
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-05T15:04:56Z",
       "title": "Suomalainen Eino Korkala suunnitteli fontin, jota tekoäly ei pysty lukemaan",
       "url": "https://yle.fi/a/74-20260335",
       "lead": "Fontti kehitettiin vastauksena huoleen, että tekstejä käytetään luvatta tekoälyn kouluttamiseen."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-04T15:04:07Z",
-      "title": "Tutkijat: Tekoäly uhkailee herkästi ydinaseilla",
-      "url": "https://yle.fi/a/74-20260615",
-      "lead": "Tekoälyn käyttö eskaloituvassa kriisissä tuo tutkijoiden mukaan uuden riskin: kielimallit suosittelevat hanakasti, että vastustajaa uhataan ydinaseen käytöllä."
     },
     {
       "personName": "tekoäly",
