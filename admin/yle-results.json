@@ -1,7 +1,35 @@
 {
-  "fetchedAt": "2026-12-16T15:44:12.966Z",
+  "fetchedAt": "2026-12-17T11:22:14.036Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-17T10:41:41Z",
+      "title": "”Siitä tulee kuin taidetta”, arvioi ohjelmisto­tekniikan professori – tekoäly on räjäyttänyt koodarien työnkuvat",
+      "url": "https://yle.fi/a/74-20260486",
+      "lead": "Ohjelmisto­kehitys on kokenut täydellisen murroksen. Asiantuntijat arvioivat, että jo valtaosa kaikista ohjelmistoista tuotetaan tekoäly­agenttien avulla."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-17T05:05:57Z",
+      "title": "Virolaisella päivystyspoliklinikalla tekoäly haastattelee potilaan ennen lääkärin tapaamista",
+      "url": "https://yle.fi/a/74-20262001",
+      "lead": "Tartossa käyttöön otettu tekoälysovellus hoitaa potilaan haastattelun, kokoaa esitiedot ja esittää yhteenvedon lääkärille."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T21:56:43Z",
+      "title": "Trump sanoo keskustelleensa tekoälyn rajoituksista Kiinan presidentin Xin kanssa",
+      "url": "https://yle.fi/a/74-20262809",
+      "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-16T16:58:20Z",
+      "title": "Tekoälyhyökkäys voi estää rahan nostamisen: näin varaudut",
+      "url": "https://yle.fi/a/74-20262684",
+      "lead": "Käteistä 72 tunniksi ja kaksi pankkikorttia käyttöön, neuvoo Rahoitusvakausvirasto."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-16T13:41:29Z",
@@ -60,13 +88,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-15T05:45:17Z",
-      "title": "Stubb: Teko­äly­katastrofi tapahtuu puolen vuoden aikana",
-      "url": "https://yle.fi/a/74-20262396",
-      "lead": "Valtiojohtajat G20-maiden kokouksessa olivat yhtä mieltä tekoälyn riskeistä Yhdysvaltain presidenttiä Donald Trumpia lukuun ottamatta."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-14T14:20:06Z",
       "title": "USU: Poliiseista tehty ennätysmäärä kanteluita – taustalla voi olla tekoäly",
       "url": "https://yle.fi/a/74-20262346",
@@ -120,27 +141,6 @@
       "title": "Tekoälytauhka on vuoden turhake",
       "url": "https://yle.fi/a/74-20261388",
       "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-05T19:15:38Z",
-      "title": "Tekoäly-yhtiöt löysivät heikkouden salaukseen liittyvästä matematiikasta",
-      "url": "https://yle.fi/a/74-20260810",
-      "lead": "Nyt tehty löytö ei liity aiemmin tällä viikolla julkaistuun vastaavaan tietoturvalöytöön."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-05T15:04:56Z",
-      "title": "Suomalainen Eino Korkala suunnitteli fontin, jota tekoäly ei pysty lukemaan",
-      "url": "https://yle.fi/a/74-20260335",
-      "lead": "Fontti kehitettiin vastauksena huoleen, että tekstejä käytetään luvatta tekoälyn kouluttamiseen."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-01T06:33:07Z",
-      "title": "Tekoäly-yhtiö löysi teoreettisen haavoittuvuuden internetiä suojaavassa salauksessa",
-      "url": "https://yle.fi/a/74-20259864",
-      "lead": "Tekoälyn nopea kehitys viime vuosina on myös nähty mahdollisena uhkana tietoturvan pohjana toimivalle salaukselle."
     },
     {
       "personName": "Teemu Roos",
