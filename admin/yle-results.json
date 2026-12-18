@@ -1,11 +1,18 @@
 {
-  "fetchedAt": "2026-12-17T11:22:14.036Z",
+  "fetchedAt": "2026-12-18T10:53:58.583Z",
   "count": 26,
   "articles": [
     {
       "personName": "tekoäly",
+      "datePublished": "2026-12-17T22:55:53Z",
+      "title": "SpaceX:ää vastaan kanne: Grok-tekoälyn väitetään neuvoneen miehen ottamaan velkaa ja tekemään itsemurhan",
+      "url": "https://yle.fi/a/74-20263042",
+      "lead": "SpaceX:ää vastaan on nostettu liittovaltion tuomio­istuimessa ainakin 20 kannetta. Myös Open AI:tä ja Googlea vastaan on nostettua useita kanteita."
+    },
+    {
+      "personName": "tekoäly",
       "datePublished": "2026-12-17T10:41:41Z",
-      "title": "”Siitä tulee kuin taidetta”, arvioi ohjelmisto­tekniikan professori – tekoäly on räjäyttänyt koodarien työnkuvat",
+      "title": "Tekoäly räjäytti koodarien työnkuvan – ”Paluuta vanhaan ei ole”, arvioi professori",
       "url": "https://yle.fi/a/74-20260486",
       "lead": "Ohjelmisto­kehitys on kokenut täydellisen murroksen. Asiantuntijat arvioivat, että jo valtaosa kaikista ohjelmistoista tuotetaan tekoäly­agenttien avulla."
     },
@@ -15,13 +22,6 @@
       "title": "Virolaisella päivystyspoliklinikalla tekoäly haastattelee potilaan ennen lääkärin tapaamista",
       "url": "https://yle.fi/a/74-20262001",
       "lead": "Tartossa käyttöön otettu tekoälysovellus hoitaa potilaan haastattelun, kokoaa esitiedot ja esittää yhteenvedon lääkärille."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-16T21:56:43Z",
-      "title": "Trump sanoo keskustelleensa tekoälyn rajoituksista Kiinan presidentin Xin kanssa",
-      "url": "https://yle.fi/a/74-20262809",
-      "lead": ""
     },
     {
       "personName": "tekoäly",
