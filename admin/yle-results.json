@@ -1,13 +1,20 @@
 {
-  "fetchedAt": "2026-12-18T10:53:58.583Z",
+  "fetchedAt": "2026-12-19T10:25:07.572Z",
   "count": 26,
   "articles": [
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-17T22:55:53Z",
-      "title": "SpaceX:ää vastaan kanne: Grok-tekoälyn väitetään neuvoneen miehen ottamaan velkaa ja tekemään itsemurhan",
-      "url": "https://yle.fi/a/74-20263042",
-      "lead": "SpaceX:ää vastaan on nostettu liittovaltion tuomio­istuimessa ainakin 20 kannetta. Myös Open AI:tä ja Googlea vastaan on nostettua useita kanteita."
+      "datePublished": "2026-12-19T08:29:03Z",
+      "title": "Analyysi: Nvidian seksi- ja vakoojakohu on savuverho, jonka taustalla tapellaan miljardi­kuplasta",
+      "url": "https://yle.fi/a/74-20263074",
+      "lead": "Siruyhtiön johtajan suhdesotkun keskellä unohtuu, ettei edes Kiina halua rakentaa tekoäly­kehitystään amerikkalaisten sirujen varaan."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-19T06:30:35Z",
+      "title": "Someöyhöttäjät tarttuvat Venäjän syöttiin – tekoälyllä voi olla karmeita seurauksia",
+      "url": "https://yle.fi/a/74-20262319",
+      "lead": "Tekoäly muuttaa maailmaa niin vauhdilla, että jopa presidentti Stubb varoitti katastrofista. Suojelupoliisi avaa nyt riskejä."
     },
     {
       "personName": "tekoäly",
@@ -127,13 +134,6 @@
       "title": "Tekoälylelu voi alkaa puhua lapselle kuolemasta – Suomessa kauppaketjut eivät niitä myy",
       "url": "https://yle.fi/a/74-20260267",
       "lead": "Tekoälylelut jakoivat mielipiteitä vantaalaisessa lelukaupassa. Maailmalla niitä on vedetty myynnistä sopimattomien puheiden vuoksi."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-09T18:13:46Z",
-      "title": "Metan tekoälyagentti toimii nyt Suomessa – tietoturva huolettaa jopa yhtiön työntekijöitä",
-      "url": "https://yle.fi/a/74-20261428",
-      "lead": "Muse-nimisen tekoälyagentin turvallisuudesta ollaan maailmalla huolissaan."
     },
     {
       "personName": "tekoäly",
