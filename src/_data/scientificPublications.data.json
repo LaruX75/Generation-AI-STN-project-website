@@ -7313,5 +7313,19 @@
     "notes": "",
     "sourceId": "openalex:https://openalex.org/W7250317359",
     "source": "openalex"
+  },
+  {
+    "id": "a1-2026-610",
+    "code": "A1",
+    "year": 2026,
+    "status": "Published",
+    "authorsText": "Yazid Albadarin; Mohammed Saqr; Nicolas Pope; Markku Tukiainen",
+    "title": "Short- and long-term impacts of generative AI-assisted debugging on learning outcomes, retention, and perceptions",
+    "venue": "Journal of Computers in Education",
+    "doi": "10.1007/s40692-026-00410-4",
+    "url": "",
+    "notes": "",
+    "sourceId": "openalex:https://openalex.org/W7252439485",
+    "source": "openalex"
   }
 ]
