@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T10:32:09.873Z",
-  "count": 22,
+  "fetchedAt": "2026-12-21T12:30:33.196Z",
+  "count": 26,
   "articles": [
     {
       "personName": "tekoäly",
@@ -143,6 +143,13 @@
       "lead": ""
     },
     {
+      "personName": "Teemu Roos",
+      "datePublished": "2026-06-06T02:31:35Z",
+      "title": "Asiantuntija uskoo, että opiskelijoita ei voi estää huijaamasta etätenteissä tekoälyllä",
+      "url": "https://yle.fi/a/74-20230056",
+      "lead": "Tietojenkäsittely­tieteen professorin Teemu Roosin mukaan ainoa aukoton ratkaisu olisi asentaa opiskelijoiden koteihin 360 asteen kamera. Se ei ole realismia."
+    },
+    {
       "personName": "Susanna Lindroos-Hovinheimo",
       "datePublished": "2026-03-11T11:29:07Z",
       "title": "Eduskunta äänesti: Susanna Lindroos-Hovinheimo apulaisoikeus­asiamieheksi",
@@ -155,6 +162,27 @@
       "title": "Perustuslakivaliokunta esittää apulaisoikeusasia­mieheksi Susanna Lindroos-Hovinheimoa tai Eeva Nykästä",
       "url": "https://yle.fi/a/74-20213792",
       "lead": ""
+    },
+    {
+      "personName": "Teemu Roos",
+      "datePublished": "2023-12-28T16:30:25Z",
+      "title": "Monet tutkijat sortuvat liioitteluun tekoälyn tulevaisuudesta – kolme esimerkkiä osoittaa, miten todellisuus tulee vastaan",
+      "url": "https://yle.fi/a/20-10005737",
+      "lead": "Helsingin yliopiston tietojenkäsittelytieteen professorin Teemu Roosin mukaan spektaakkelimaiset ennustukset tekoälystä johtuvat usein siitä, että toisten ihmisten tekemää työtä on helppo vähätellä. "
+    },
+    {
+      "personName": "Teemu Roos",
+      "datePublished": "2023-05-27T05:05:34Z",
+      "title": "Tekoälyn kehitys pelästyttää ja ala pyytää lisää sääntelyä – suomalaistutkijan mukaan merkittäviä haittoja on jo nähty",
+      "url": "https://yle.fi/a/74-20033804",
+      "lead": "Ykkösaamun suorassa lähetyksessä keskusteltiin tekoälyn kehityksestä, sen nopeudesta ja kehityksen seurauksista yhteiskunnissa. Vieraana oli professori Teemu Roos Suomen tekoälykeskuksesta."
+    },
+    {
+      "personName": "Teemu Roos",
+      "datePublished": "2023-05-25T11:05:51Z",
+      "title": "Ykkösaamun vieraana on professori Teemu Roos – mitä haluat kysyä tekoälyasiantuntijalta?",
+      "url": "https://yle.fi/a/74-20021683",
+      "lead": "Tekoälyn nopea kehittyminen on saanut ihmiset mietteliäiksi.  Miten tekoälyn uhat ja mahdollisuudet painottuvat? Ykkösaamun vieraana TV1:ssä ja Yle Radio 1:ssä lauantaina on tietojenkäsittelytieteen professori, tekoälyyn erikoistunut Teemu Roos."
     }
   ]
 }
