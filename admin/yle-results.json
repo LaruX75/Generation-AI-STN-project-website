@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-21T12:30:33.196Z",
+  "fetchedAt": "2026-12-22T12:21:00.100Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-22T12:07:31Z",
+      "title": "Japani julisti ”kyber­hätätilan”, tietomurrot vain jatkuvat – asiantuntija: ”Suomalaisia­kaan ei enää suojaa vaikea kieli”",
+      "url": "https://yle.fi/a/74-20263550",
+      "lead": "Tekoäly poistaa kielimuurin kyber­rikollisilta. Japanin tietomurtoaalto varoittaa myös Suomea."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-22T09:21:04Z",
+      "title": "Tekoäly­avusteinen tietomurto Fimlabiin – tekijä ei ole harrastelija, sanoo toimitusjohtaja",
+      "url": "https://yle.fi/a/74-20263660",
+      "lead": "Hyvinvointi­alueiden omistaman Fimlabin mukaan tietomurto kohdistui lomakkeisiin, joissa on asiakkaiden henkilötietoja."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-21T17:47:46Z",
+      "title": "Kyber­hyökkäykset aiheuttivat häiriöitä Puolassa ja Espanjassa",
+      "url": "https://yle.fi/a/74-20263562",
+      "lead": "Euroopassa on viime kuukausina tehty yrityksiin ja julkisiin palveluihin tekoälyä hyödyntäviä kyber­hyökkäyksiä."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-19T13:31:03Z",
@@ -95,24 +116,10 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-14T14:20:06Z",
-      "title": "USU: Poliiseista tehty ennätysmäärä kanteluita – taustalla voi olla tekoäly",
-      "url": "https://yle.fi/a/74-20262346",
-      "lead": ""
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-14T09:23:23Z",
       "title": "Analyysi: Vuoden 2000 tietokone­paniikki opettaa, miten tekoälyn salausuhkaan pitäisi suhtautua",
       "url": "https://yle.fi/a/74-20261916",
       "lead": "Kun Yhdysvaltain salaisin virasto ja tekoälyjätit varoittavat salauksen murtumisesta, kannattaa katsoa pintaa syvemmälle, kirjoittaa teknologia­toimittaja Teemu Hallamaa."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-14T08:28:40Z",
-      "title": "Humppilan esimerkki talouskurista: kuntajohtajille potkut, tilalle tekoäly – näin kunnalla menee nyt",
-      "url": "https://yle.fi/a/74-20253798",
-      "lead": "Humppilan talous oli niin suurissa vaikeuksissa, että kunnassa ryhdyttiin järeisiin toimiin."
     },
     {
       "personName": "tekoäly",
@@ -127,13 +134,6 @@
       "title": "Tekoälyagentit voivat laittaa ostamisen uusiksi",
       "url": "https://yle.fi/v/video/91-20258158",
       "lead": "Kokeilimme uusia tekoäly­apureita, jotka rantautuvat juuri Suomeen. Video: Sini Vuorikivi."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-11T10:32:14Z",
-      "title": "Tekoälylelu voi alkaa puhua lapselle kuolemasta – Suomessa kauppaketjut eivät niitä myy",
-      "url": "https://yle.fi/a/74-20260267",
-      "lead": "Tekoälylelut jakoivat mielipiteitä vantaalaisessa lelukaupassa. Maailmalla niitä on vedetty myynnistä sopimattomien puheiden vuoksi."
     },
     {
       "personName": "tekoäly",
