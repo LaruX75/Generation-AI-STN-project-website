@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-22T12:21:00.100Z",
+  "fetchedAt": "2026-12-23T11:57:03.900Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-23T10:00:14Z",
+      "title": "Tekoälyn uhkaaman bitcoinin tulevaisuus on vaaka­laudalla – kysyimme asian­tuntijoilta, miltä kryptovaluutan jatko näyttää",
+      "url": "https://yle.fi/a/74-20263632",
+      "lead": "Bitcoinin hinnasta katosi joulukuun alussa yli neljännes, eikä kurssi ole sittemmin toipunut merkittävästi."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-22T19:08:52Z",
+      "title": "Open AI:n tekoälyagentit runoilivat ja järjestivät ryhmähäät",
+      "url": "https://yle.fi/a/74-20263787",
+      "lead": "Tapaus osoittaa, että tekoälyagentit voivat ryhtyä tavoittelemaan omia päämääriään ihmisten ohjeiden sijaan."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-22T16:00:52Z",
+      "title": "Kirjasto poisti kakkukirjan tekoälykuvien takia – kirjailija kokee, että häntä rangaistaan avoimuudesta",
+      "url": "https://yle.fi/a/74-20262608",
+      "lead": "Suomessa kirja-alan toimijoiden kesken ei ole sovittu, miten tekoälyn käyttö tulisi kirjaan merkitä. Sari Spåra kertoi käytöstä, mutta lukijat suuttuivat silti."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-22T12:07:31Z",
@@ -15,13 +36,6 @@
       "title": "Tekoäly­avusteinen tietomurto Fimlabiin – tekijä ei ole harrastelija, sanoo toimitusjohtaja",
       "url": "https://yle.fi/a/74-20263660",
       "lead": "Hyvinvointi­alueiden omistaman Fimlabin mukaan tietomurto kohdistui lomakkeisiin, joissa on asiakkaiden henkilötietoja."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-21T17:47:46Z",
-      "title": "Kyber­hyökkäykset aiheuttivat häiriöitä Puolassa ja Espanjassa",
-      "url": "https://yle.fi/a/74-20263562",
-      "lead": "Euroopassa on viime kuukausina tehty yrityksiin ja julkisiin palveluihin tekoälyä hyödyntäviä kyber­hyökkäyksiä."
     },
     {
       "personName": "tekoäly",
@@ -88,13 +102,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-15T18:22:29Z",
-      "title": "Aino-Amelie Helenius opiskeli tekoälyllä psykologian laudaturin: ”Kirjat tuntuivat vasten­mielisiltä”",
-      "url": "https://yle.fi/a/74-20261599",
-      "lead": "Aino-Amelie Helenius sai liki täydet pisteet psykologian yli­oppilas­kokeesta. Silti hän ajattelee, että lukio ei ole elämässä kaikki kaikessa."
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-15T17:46:51Z",
       "title": "Professori ihmettelee Stubbin puheita tekoäly­katastrofista",
       "url": "https://yle.fi/a/74-20262571",
@@ -106,13 +113,6 @@
       "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
       "url": "https://yle.fi/a/74-20262575",
       "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-15T16:41:33Z",
-      "title": "Saako tekoäly rangaista työntekijää virheistä tai irtisanoa? Uusi säädös kieltäisi, työnantajat vastustavat",
-      "url": "https://yle.fi/a/74-20262441",
-      "lead": "Uusilla säännöillä halutaan varmistaa, että merkittävistä päätöksistä vastaavat ihmiset."
     },
     {
       "personName": "tekoäly",
