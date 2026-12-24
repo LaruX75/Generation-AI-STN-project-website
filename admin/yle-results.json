@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T11:57:03.900Z",
+  "fetchedAt": "2026-12-24T12:01:52.040Z",
   "count": 26,
   "articles": [
     {
@@ -22,13 +22,6 @@
       "title": "Kirjasto poisti kakkukirjan tekoälykuvien takia – kirjailija kokee, että häntä rangaistaan avoimuudesta",
       "url": "https://yle.fi/a/74-20262608",
       "lead": "Suomessa kirja-alan toimijoiden kesken ei ole sovittu, miten tekoälyn käyttö tulisi kirjaan merkitä. Sari Spåra kertoi käytöstä, mutta lukijat suuttuivat silti."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-22T12:07:31Z",
-      "title": "Japani julisti ”kyber­hätätilan”, tietomurrot vain jatkuvat – asiantuntija: ”Suomalaisia­kaan ei enää suojaa vaikea kieli”",
-      "url": "https://yle.fi/a/74-20263550",
-      "lead": "Tekoäly poistaa kielimuurin kyber­rikollisilta. Japanin tietomurtoaalto varoittaa myös Suomea."
     },
     {
       "personName": "tekoäly",
@@ -113,6 +106,13 @@
       "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
       "url": "https://yle.fi/a/74-20262575",
       "lead": ""
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-15T16:41:33Z",
+      "title": "Saako tekoäly rangaista työntekijää virheistä tai irtisanoa? Uusi säädös kieltäisi, työnantajat vastustavat",
+      "url": "https://yle.fi/a/74-20262441",
+      "lead": "Uusilla säännöillä halutaan varmistaa, että merkittävistä päätöksistä vastaavat ihmiset."
     },
     {
       "personName": "tekoäly",
