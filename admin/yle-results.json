@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2026-12-24T12:01:52.040Z",
+  "fetchedAt": "2026-12-25T11:54:05.690Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-25T08:31:14Z",
+      "title": "Trump hyväksyy tekoälysirujen viennin rajoitukset – Kiina varoittaa vastatoimista",
+      "url": "https://yle.fi/a/74-20263991",
+      "lead": "Donald Trumpin mukaan uusi laki voi aiheuttaa paljon ongelmia, mutta hän allekirjoittaa esityksen silti."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-23T10:00:14Z",
@@ -106,13 +113,6 @@
       "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
       "url": "https://yle.fi/a/74-20262575",
       "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-15T16:41:33Z",
-      "title": "Saako tekoäly rangaista työntekijää virheistä tai irtisanoa? Uusi säädös kieltäisi, työnantajat vastustavat",
-      "url": "https://yle.fi/a/74-20262441",
-      "lead": "Uusilla säännöillä halutaan varmistaa, että merkittävistä päätöksistä vastaavat ihmiset."
     },
     {
       "personName": "tekoäly",
