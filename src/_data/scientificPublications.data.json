@@ -7327,5 +7327,19 @@
     "notes": "",
     "sourceId": "openalex:https://openalex.org/W7252439485",
     "source": "openalex"
+  },
+  {
+    "id": "a1-2026-611",
+    "code": "A1",
+    "year": 2026,
+    "status": "Published",
+    "authorsText": "Juho Kahila; Henriikka Vartiainen; Sonsoles López‐Pernas; Matti Tedre",
+    "title": "Children’s data privacy concerns on social media",
+    "venue": "Journal of Media Literacy Education",
+    "doi": "10.23860/jmle-2026-18-3-4",
+    "url": "",
+    "notes": "",
+    "sourceId": "openalex:https://openalex.org/W4394863292",
+    "source": "openalex"
   }
 ]
