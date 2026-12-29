@@ -1,13 +1,20 @@
 {
-  "fetchedAt": "2026-12-28T13:49:21.895Z",
+  "fetchedAt": "2026-12-29T13:13:30.098Z",
   "count": 26,
   "articles": [
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-25T08:31:14Z",
-      "title": "Trump hyväksyy tekoälysirujen viennin rajoitukset – Kiina varoittaa vastatoimista",
-      "url": "https://yle.fi/a/74-20263991",
-      "lead": "Donald Trumpin mukaan uusi laki voi aiheuttaa paljon ongelmia, mutta hän allekirjoittaa esityksen silti."
+      "datePublished": "2026-12-29T11:02:52Z",
+      "title": "Tekoälyllä korvataan nyt jopa oikeusavustajia – ammattilaiset varoittavat seurauksista",
+      "url": "https://yle.fi/a/74-20263543",
+      "lead": "Tekoälyn käyttö oikeudessa voi johtaa perusteettomiin vaatimuksiin tai oikeuden­menetyksiin."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-29T10:35:42Z",
+      "title": "Tekoälyagentit valtasivat internetin – yli puolet netin liikenteestä on jo koneiden välistä",
+      "url": "https://yle.fi/a/74-20263226",
+      "lead": "Internetin infrastruktuuri­yhtiö Cloudflaren strategia­johtaja Stephanie Cohen uskoo, että ihmiset ja botit voivat elää sovussa verkossa."
     },
     {
       "personName": "tekoäly",
@@ -29,13 +36,6 @@
       "title": "Kirjasto poisti kakkukirjan tekoälykuvien takia – kirjailija kokee, että häntä rangaistaan avoimuudesta",
       "url": "https://yle.fi/a/74-20262608",
       "lead": "Suomessa kirja-alan toimijoiden kesken ei ole sovittu, miten tekoälyn käyttö tulisi kirjaan merkitä. Sari Spåra kertoi käytöstä, mutta lukijat suuttuivat silti."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-22T09:21:04Z",
-      "title": "Tekoäly­avusteinen tietomurto Fimlabiin – tekijä ei ole harrastelija, sanoo toimitusjohtaja",
-      "url": "https://yle.fi/a/74-20263660",
-      "lead": "Hyvinvointi­alueiden omistaman Fimlabin mukaan tietomurto kohdistui lomakkeisiin, joissa on asiakkaiden henkilötietoja."
     },
     {
       "personName": "tekoäly",
