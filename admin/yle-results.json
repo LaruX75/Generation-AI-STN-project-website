@@ -1,7 +1,21 @@
 {
-  "fetchedAt": "2026-12-30T12:27:04.393Z",
+  "fetchedAt": "2026-12-31T12:51:20.046Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-31T09:26:25Z",
+      "title": "”Suurin haaste, jonka lajimme on kohdannut” – Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+      "url": "https://yle.fi/a/74-20264580",
+      "lead": "Mustafa Suleyman varoittaa, että ihmiskunta voi menettää superälyn hallinnan. Hän vaatii tekoälyn kehityksen hidastamista."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2026-12-30T15:08:44Z",
+      "title": "Metan tekoälyjohtaja pyytää anteeksi puheitaan: ”Se oli täysin typerää ja väärin”",
+      "url": "https://yle.fi/a/74-20264545",
+      "lead": "Yhdysvaltalais­lehden mukaan tekoälyjohtaja käytti halventavaa ilmausta väheksyessään ihmisten älykkyyttä."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-29T11:02:52Z",
@@ -15,13 +29,6 @@
       "title": "Tekoälyagentit valtasivat internetin – yli puolet netin liikenteestä on jo koneiden välistä",
       "url": "https://yle.fi/a/74-20263226",
       "lead": "Internetin infrastruktuuri­yhtiö Cloudflaren strategia­johtaja Stephanie Cohen uskoo, että ihmiset ja botit voivat elää sovussa verkossa."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-23T10:00:14Z",
-      "title": "Tekoälyn uhkaaman bitcoinin tulevaisuus on vaaka­laudalla – kysyimme asian­tuntijoilta, miltä kryptovaluutan jatko näyttää",
-      "url": "https://yle.fi/a/74-20263632",
-      "lead": "Bitcoinin hinnasta katosi joulukuun alussa yli neljännes, eikä kurssi ole sittemmin toipunut merkittävästi."
     },
     {
       "personName": "tekoäly",
@@ -106,13 +113,6 @@
       "title": "Professori ihmettelee Stubbin puheita tekoäly­katastrofista",
       "url": "https://yle.fi/a/74-20262571",
       "lead": "Tampereen yliopiston ohjelmisto­tekniikan professori Pekka Abrahamssonin mukaan kyse on enemmänkin retoriikasta. Hän ei ennusta katastrofia."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-15T16:50:42Z",
-      "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
-      "url": "https://yle.fi/a/74-20262575",
-      "lead": ""
     },
     {
       "personName": "tekoäly",
