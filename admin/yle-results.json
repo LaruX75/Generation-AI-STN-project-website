@@ -1,7 +1,28 @@
 {
-  "fetchedAt": "2026-12-31T12:51:20.046Z",
+  "fetchedAt": "2027-01-01T13:19:48.097Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2027-01-01T09:30:35Z",
+      "title": "Presidentti Stubb: Venäjä on Suomen suurin turvallisuusuhka, mutta suomalaisten ei pidä alistua pelolle",
+      "url": "https://yle.fi/a/74-20264685",
+      "lead": "Tasavallan presidentti Alexander Stubb kuvasi uudenvuodenpuheessaan Suomen turvallisuusympäristöä myrskyisäksi – nuorille hän haluaa luoda toivoa."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2027-01-01T06:00:39Z",
+      "title": "Kolme sijoitus­ammattilaista arvioi markkinoiden suuntaa vuonna 2027 – tekoälyn hyödyt voivat levitä laajemmalle",
+      "url": "https://yle.fi/a/74-20264455",
+      "lead": "Yllättäjiä voi olla esimerkiksi lääkeyhtiöissä, kaupassa ja maataloudessa."
+    },
+    {
+      "personName": "tekoäly",
+      "datePublished": "2027-01-01T05:06:59Z",
+      "title": "Analyysi: Vihainen Trump, sodan laajeneminen Euroopassa – vuosi 2027 voi olla hirmuinen",
+      "url": "https://yle.fi/a/74-20263641",
+      "lead": "Asiantuntijat arvioivat alkavaan vuoteen liittyvän paljon riskejä, toteaa ulkomaantoimittaja Esko Varho."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2026-12-31T09:26:25Z",
@@ -81,20 +102,6 @@
     },
     {
       "personName": "tekoäly",
-      "datePublished": "2026-12-16T13:41:29Z",
-      "title": "USA:ssa neljä osavaltiota haastoi tekoäly-yhtiöt oikeuteen vaatien lisää turvatoimia",
-      "url": "https://yle.fi/a/74-20262762",
-      "lead": ""
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-16T12:12:01Z",
-      "title": "Taiwan ja Japani yhteistyöhön tekoälyn ja mikrosirujen saralla",
-      "url": "https://yle.fi/a/74-20262729",
-      "lead": ""
-    },
-    {
-      "personName": "tekoäly",
       "datePublished": "2026-12-16T09:51:11Z",
       "title": "Presidentti Stubb varoitti katastrofista – tekoälyn suurmaat Kiina ja Yhdysvallat eivät tue Suomen vetoomusta",
       "url": "https://yle.fi/a/74-20262667",
@@ -120,13 +127,6 @@
       "title": "Analyysi: Vuoden 2000 tietokone­paniikki opettaa, miten tekoälyn salausuhkaan pitäisi suhtautua",
       "url": "https://yle.fi/a/74-20261916",
       "lead": "Kun Yhdysvaltain salaisin virasto ja tekoälyjätit varoittavat salauksen murtumisesta, kannattaa katsoa pintaa syvemmälle, kirjoittaa teknologia­toimittaja Teemu Hallamaa."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-14T03:30:39Z",
-      "title": "Löytääkö tekoälyapuri hajuveden tai Playstationin halvalla? Testasimme agentit jouluostoksilla",
-      "url": "https://yle.fi/a/74-20261227",
-      "lead": "AI-agentit eli tekoälyapurit rantautuvat Suomeen. Strategi odottaa, että ne mullistavat markkinoita ja säästävät kuluttajien aika ja rahaa."
     },
     {
       "personName": "tekoäly",
