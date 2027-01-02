@@ -1,7 +1,14 @@
 {
-  "fetchedAt": "2027-01-01T13:19:48.097Z",
+  "fetchedAt": "2027-01-02T11:52:30.294Z",
   "count": 26,
   "articles": [
+    {
+      "personName": "tekoäly",
+      "datePublished": "2027-01-01T17:02:53Z",
+      "title": "Analogisuus nousee vuoden 2027 vahvaksi trendiksi, sanoo ennakointi­asiantuntija",
+      "url": "https://yle.fi/a/74-20264785",
+      "lead": "Luottamuksen merkitys, palautuminen ja analogisuus. Muun muassa tällaisiin trendeihin voit törmätä useasti tänä vuonna."
+    },
     {
       "personName": "tekoäly",
       "datePublished": "2027-01-01T09:30:35Z",
@@ -120,13 +127,6 @@
       "title": "Professori ihmettelee Stubbin puheita tekoäly­katastrofista",
       "url": "https://yle.fi/a/74-20262571",
       "lead": "Tampereen yliopiston ohjelmisto­tekniikan professori Pekka Abrahamssonin mukaan kyse on enemmänkin retoriikasta. Hän ei ennusta katastrofia."
-    },
-    {
-      "personName": "tekoäly",
-      "datePublished": "2026-12-14T09:23:23Z",
-      "title": "Analyysi: Vuoden 2000 tietokone­paniikki opettaa, miten tekoälyn salausuhkaan pitäisi suhtautua",
-      "url": "https://yle.fi/a/74-20261916",
-      "lead": "Kun Yhdysvaltain salaisin virasto ja tekoälyjätit varoittavat salauksen murtumisesta, kannattaa katsoa pintaa syvemmälle, kirjoittaa teknologia­toimittaja Teemu Hallamaa."
     },
     {
       "personName": "tekoäly",
